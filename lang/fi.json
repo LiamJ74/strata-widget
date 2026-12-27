@@ -17,6 +17,7 @@
 "root_t": "Rootattu puhelin?",
 "root": "Ota ”Root-ominaisuudet” käyttöön sovelluksessa: syvyystehoste seuraa widgetejäsi, kun siirrät niitä.",
 "independent": "Strata Widget on itsenäinen sovellus. Se ei ole sidoksissa TimeTree, Inc:iin.",
+"privacy_accounts": "Jos kirjaudut kalenteritilille, sovellus on suoraan yhteydessä kyseiseen palveluun. Salasana tai istunto pysyy salattuna puhelimessasi.",
 "privacy_t": "Tietosuoja",
 "privacy": "Strata Widget ei kerää mitään. Kalenterit, ilmoitukset ja terveystiedot luetaan puhelimessasi vain widgeteissäsi näyttämistä varten. Sovellus yhdistää internetiin vain säätä varten (Open-Meteo saa valitsemasi paikkakunnan sijainnin ja hakemasi nimen), lukeakseen lisäämäsi kalenterilinkit ja ladatakseen Googlen työkalun, joka rajaa kuvien kohteet. Jos otat käyttöön sään sijainnissasi, likimääräinen sijaintisi luetaan myös sovelluksen ollessa suljettuna, pyöristetään noin 1 km:n tarkkuuteen ja lähetetään vain Open-Meteolle ja Androidin palveluun, joka hakee paikkakunnan nimen.",
 "play": "Lataa Google Playsta",

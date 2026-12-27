@@ -17,6 +17,7 @@
 "root_t": "Điện thoại đã root?",
 "root": "Bật “Tính năng root” trong ứng dụng: hiệu ứng chiều sâu sẽ đi theo khi bạn di chuyển tiện ích.",
 "independent": "Strata Widget là ứng dụng độc lập, không liên kết với TimeTree, Inc.",
+"privacy_accounts": "Nếu bạn đăng nhập tài khoản lịch, ứng dụng kết nối trực tiếp với dịch vụ đó. Mật khẩu hoặc phiên được mã hóa trên điện thoại của bạn.",
 "privacy_t": "Quyền riêng tư",
 "privacy": "Strata Widget không thu thập gì cả. Lịch, thông báo và dữ liệu sức khỏe được đọc trên điện thoại của bạn, chỉ để hiển thị trong tiện ích. Ứng dụng chỉ kết nối Internet để lấy thời tiết (Open-Meteo nhận vị trí của thành phố bạn chọn và tên bạn tìm kiếm), đọc các đường liên kết lịch bạn thêm và tải công cụ tách chủ thể khỏi ảnh của Google. Nếu bạn bật thời tiết nơi bạn đang ở, vị trí gần đúng của bạn được đọc, ngay cả khi ứng dụng đã đóng, làm tròn khoảng 1 km và chỉ gửi đến Open-Meteo và dịch vụ của Android tìm tên thành phố.",
 "play": "Tải trên Google Play",

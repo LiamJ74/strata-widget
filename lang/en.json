@@ -17,6 +17,7 @@
 "root_t": "Rooted phone?",
 "root": "Turn on “Root features” in the app: the depth effect follows your widgets when you move them.",
 "independent": "Strata Widget is an independent app. It is not affiliated with TimeTree, Inc.",
+"privacy_accounts": "If you sign in to a calendar account, the app talks directly to that service. Your password or session stays encrypted on your phone.",
 "privacy_t": "Privacy",
 "privacy": "Strata Widget collects nothing. Calendars, notifications and health data are read on your phone, only to be shown in your widgets. The app connects to the internet only for the weather (Open-Meteo receives the position of the town you choose, and the name you search for), to read the calendar links you add, and to download Google's tool that cuts out photos. If you turn on the weather where you are, your approximate location is read, even when the app is closed, rounded to about 1 km, and sent only to Open-Meteo and to Android's service that finds the town's name.",
 "play": "Get it on Google Play",

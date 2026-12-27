@@ -17,6 +17,7 @@
 "root_t": "Telefon z rootem?",
 "root": "Włącz „Funkcje root” w aplikacji: efekt głębi podąży za przenoszonymi widżetami.",
 "independent": "Strata Widget to niezależna aplikacja. Nie jest powiązana z TimeTree, Inc.",
+"privacy_accounts": "Jeśli zalogujesz się na konto kalendarza, aplikacja łączy się bezpośrednio z tą usługą. Hasło lub sesja pozostaje zaszyfrowana w telefonie.",
 "privacy_t": "Prywatność",
 "privacy": "Strata Widget niczego nie zbiera. Kalendarze, powiadomienia i dane o zdrowiu są odczytywane na Twoim telefonie wyłącznie po to, by pokazać je w widżetach. Aplikacja łączy się z internetem tylko po to, by sprawdzić pogodę (Open-Meteo otrzymuje położenie wybranej miejscowości i wyszukiwaną nazwę), odczytać dodane przez Ciebie linki do kalendarzy i pobrać narzędzie Google do wycinania zdjęć. Jeśli włączysz pogodę w miejscu, w którym jesteś, Twoja przybliżona lokalizacja jest odczytywana, także przy zamkniętej aplikacji, zaokrąglana do około 1 km i wysyłana tylko do Open-Meteo i do usługi Androida, która znajduje nazwę miejscowości.",
 "play": "Pobierz z Google Play",

@@ -17,6 +17,7 @@
 "root_t": "手机已 root？",
 "root": "在应用中开启“Root 功能”：移动小组件时，景深效果会自动跟随。",
 "independent": "Strata Widget 是一款独立应用，与 TimeTree, Inc. 没有关联。",
+"privacy_accounts": "如果您登录日历账号，应用会直接与该服务通信。密码或会话加密保存在您的手机上。",
 "privacy_t": "隐私",
 "privacy": "Strata Widget 不收集任何数据。日历、通知和健康数据都在你的手机上读取，仅用于在小组件中显示。应用只在以下情况联网：获取天气（Open-Meteo 会收到你所选城市的位置和你搜索的城市名称）、读取你添加的日历链接，以及下载 Google 的照片抠图工具。如果您开启所在位置的天气，应用会读取您的大致位置（即使应用已关闭），四舍五入到约 1 公里，仅发送给 Open-Meteo 和用于查找城市名称的 Android 服务。",
 "play": "在 Google Play 下载",

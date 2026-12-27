@@ -17,6 +17,7 @@
 "root_t": "Telefon sudah di-root?",
 "root": "Hidupkan “Ciri root” dalam apl: kesan kedalaman mengikut widget apabila anda mengalihkannya.",
 "independent": "Strata Widget ialah apl bebas dan tidak bergabung dengan TimeTree, Inc.",
+"privacy_accounts": "Jika anda log masuk ke akaun kalendar, aplikasi berhubung terus dengan perkhidmatan itu. Kata laluan atau sesi kekal disulitkan pada telefon anda.",
 "privacy_t": "Privasi",
 "privacy": "Strata Widget tidak mengumpulkan apa-apa. Kalendar, pemberitahuan dan data kesihatan dibaca pada telefon anda, hanya untuk ditunjukkan dalam widget anda. Apl bersambung ke Internet hanya untuk cuaca (Open-Meteo menerima kedudukan bandar yang anda pilih dan nama yang anda cari), untuk membaca pautan kalendar yang anda tambah, dan untuk memuat turun alat Google yang memotong foto. Jika anda menghidupkan cuaca di tempat anda berada, anggaran lokasi anda dibaca, walaupun apl ditutup, dibundarkan kepada kira-kira 1 km, dan dihantar hanya kepada Open-Meteo dan perkhidmatan Android yang mencari nama bandar.",
 "play": "Dapatkan di Google Play",

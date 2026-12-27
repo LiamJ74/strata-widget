@@ -17,6 +17,7 @@
 "root_t": "Ponsel sudah di-root?",
 "root": "Aktifkan “Fitur root” di aplikasi: efek kedalaman mengikuti widget saat Anda memindahkannya.",
 "independent": "Strata Widget adalah aplikasi independen dan tidak berafiliasi dengan TimeTree, Inc.",
+"privacy_accounts": "Jika kamu masuk ke akun kalender, aplikasi terhubung langsung ke layanan itu. Kata sandi atau sesi tetap terenkripsi di ponselmu.",
 "privacy_t": "Privasi",
 "privacy": "Strata Widget tidak mengumpulkan apa pun. Kalender, notifikasi, dan data kesehatan dibaca di ponsel Anda, hanya untuk ditampilkan di widget. Aplikasi terhubung ke internet hanya untuk cuaca (Open-Meteo menerima posisi kota yang Anda pilih dan nama yang Anda telusuri), untuk membaca link kalender yang Anda tambahkan, dan untuk mendownload alat dari Google yang memisahkan subjek foto. Jika Anda mengaktifkan cuaca di tempat Anda berada, perkiraan lokasi Anda dibaca, bahkan saat aplikasi ditutup, dibulatkan sekitar 1 km, dan hanya dikirim ke Open-Meteo dan layanan Android yang mencari nama kota.",
 "play": "Dapatkan di Google Play",
