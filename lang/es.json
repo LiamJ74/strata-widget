@@ -18,7 +18,7 @@
 "root": "Activa «Funciones root» en la app: el efecto de profundidad sigue a tus widgets cuando los mueves.",
 "independent": "Strata Widget es una app independiente. No está afiliada a TimeTree, Inc.",
 "privacy_t": "Privacidad",
-"privacy": "Strata Widget no recopila nada. Los calendarios, las notificaciones y los datos de salud se leen en tu teléfono, solo para mostrarlos en tus widgets. La app se conecta a internet únicamente para el clima (Open-Meteo recibe la ubicación de la ciudad que eliges y el nombre que buscas), para leer los enlaces de calendario que añades y para descargar la herramienta de Google que recorta las fotos.",
+"privacy": "Strata Widget no recopila nada. Los calendarios, las notificaciones y los datos de salud se leen en tu teléfono, solo para mostrarlos en tus widgets. La app se conecta a internet únicamente para el clima (Open-Meteo recibe la ubicación de la ciudad que eliges y el nombre que buscas), para leer los enlaces de calendario que añades y para descargar la herramienta de Google que recorta las fotos. Si activas el tiempo donde estás, se lee tu ubicación aproximada, incluso con la app cerrada, se redondea a 1 km aproximadamente y se envía solo a Open-Meteo y al servicio de Android que encuentra el nombre de la ciudad.",
 "play": "Disponible en Google Play",
 "play_soon": "Muy pronto en Google Play",
 "module_t": "Módulo TimeTree",
@@ -35,5 +35,8 @@
 "only_3_t": "TimeTree en tus widgets",
 "only_3": "Tus recordatorios de TimeTree aparecen junto a tus otros calendarios, sin root. Con el módulo, todos tus eventos.",
 "only_4_t": "Un estilo sacado de tu fondo de pantalla",
-"only_4": "Los colores, el efecto esmerilado e incluso la forma de los widgets pueden seguir tu fondo de pantalla."
+"only_4": "Los colores, el efecto esmerilado e incluso la forma de los widgets pueden seguir tu fondo de pantalla.",
+"demo_without": "Sin profundidad",
+"demo_with": "Con profundidad",
+"demo_widgets": "Tus widgets también"
 }

@@ -18,7 +18,7 @@
 "root": "Slå på «Rootfunksjoner» i appen: Dybdeeffekten følger widgetene når du flytter dem.",
 "independent": "Strata Widget er en uavhengig app. Den er ikke tilknyttet TimeTree, Inc.",
 "privacy_t": "Personvern",
-"privacy": "Strata Widget samler ikke inn noe. Kalendere, varsler og helsedata leses på telefonen din, bare for å vises i widgetene dine. Appen kobler seg til internett bare for været (Open-Meteo mottar posisjonen til stedet du velger, og navnet du søker etter), for å lese kalenderlinkene du legger til, og for å laste ned Googles verktøy som klipper ut motiver i bilder.",
+"privacy": "Strata Widget samler ikke inn noe. Kalendere, varsler og helsedata leses på telefonen din, bare for å vises i widgetene dine. Appen kobler seg til internett bare for været (Open-Meteo mottar posisjonen til stedet du velger, og navnet du søker etter), for å lese kalenderlinkene du legger til, og for å laste ned Googles verktøy som klipper ut motiver i bilder. Hvis du slår på været der du er, leses den omtrentlige posisjonen din, også når appen er lukket, rundes av til ca. 1 km og sendes bare til Open-Meteo og til Androids tjeneste som finner stedsnavnet.",
 "play": "Tilgjengelig på Google Play",
 "play_soon": "Kommer snart på Google Play",
 "module_t": "TimeTree-modul",
@@ -35,5 +35,8 @@
 "only_3_t": "TimeTree i widgetene dine",
 "only_3": "TimeTree-påminnelsene dine vises ved siden av de andre kalenderne dine, uten root. Med modulen får du alle aktivitetene.",
 "only_4_t": "En stil hentet fra bakgrunnen din",
-"only_4": "Farger, frostet glass og til og med formen på widgetene kan følge bakgrunnen din."
+"only_4": "Farger, frostet glass og til og med formen på widgetene kan følge bakgrunnen din.",
+"demo_without": "Uten dybde",
+"demo_with": "Med dybde",
+"demo_widgets": "Widgetene dine også"
 }

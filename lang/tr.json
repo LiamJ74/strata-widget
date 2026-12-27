@@ -18,7 +18,7 @@
 "root": "Uygulamada “Root özellikleri”ni açın: Taşıdığınızda derinlik efekti widget'larınızı izler.",
 "independent": "Strata Widget bağımsız bir uygulamadır. TimeTree, Inc. ile bağlantısı yoktur.",
 "privacy_t": "Gizlilik",
-"privacy": "Strata Widget hiçbir veri toplamaz. Takvimler, bildirimler ve sağlık verileri yalnızca widget'larınızda gösterilmek üzere telefonunuzda okunur. Uygulama internete yalnızca hava durumu (Open-Meteo, seçtiğiniz şehrin konumunu ve aradığınız adı alır), eklediğiniz takvim bağlantılarını okumak ve Google'ın fotoğraf kesme aracını indirmek için bağlanır.",
+"privacy": "Strata Widget hiçbir veri toplamaz. Takvimler, bildirimler ve sağlık verileri yalnızca widget'larınızda gösterilmek üzere telefonunuzda okunur. Uygulama internete yalnızca hava durumu (Open-Meteo, seçtiğiniz şehrin konumunu ve aradığınız adı alır), eklediğiniz takvim bağlantılarını okumak ve Google'ın fotoğraf kesme aracını indirmek için bağlanır. Bulunduğun yerin havasını açarsan yaklaşık konumun uygulama kapalıyken bile okunur, yaklaşık 1 km'ye yuvarlanır ve yalnızca Open-Meteo'ya ve şehrin adını bulan Android hizmetine gönderilir.",
 "play": "Google Play'den edinin",
 "play_soon": "Yakında Google Play'de",
 "module_t": "TimeTree modülü",
@@ -35,5 +35,8 @@
 "only_3_t": "Widget'larınızda TimeTree",
 "only_3": "TimeTree hatırlatıcılarınız root olmadan diğer takvimlerinizin yanında görünür. Modülle tüm etkinlikleriniz.",
 "only_4_t": "Duvar kâğıdınızdan gelen stil",
-"only_4": "Renkler, buzlu cam ve hatta widget'ların şekli duvar kâğıdınıza uyabilir."
+"only_4": "Renkler, buzlu cam ve hatta widget'ların şekli duvar kâğıdınıza uyabilir.",
+"demo_without": "Derinlik olmadan",
+"demo_with": "Derinlikle",
+"demo_widgets": "Widget'ların da"
 }

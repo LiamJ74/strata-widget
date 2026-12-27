@@ -18,7 +18,7 @@
 "root": "Zapněte v aplikaci „Funkce pro root“: efekt hloubky se přizpůsobí, když widgety přesunete.",
 "independent": "Strata Widget je nezávislá aplikace. Není spojena se společností TimeTree, Inc.",
 "privacy_t": "Ochrana soukromí",
-"privacy": "Strata Widget nic neshromažďuje. Kalendáře, oznámení a zdravotní údaje se čtou ve vašem telefonu jen proto, aby se zobrazily ve widgetech. Aplikace se připojuje k internetu jen kvůli počasí (Open-Meteo obdrží polohu vybraného města a hledaný název), kvůli čtení odkazů na kalendáře, které přidáte, a kvůli stažení nástroje Google pro vyřezávání fotek.",
+"privacy": "Strata Widget nic neshromažďuje. Kalendáře, oznámení a zdravotní údaje se čtou ve vašem telefonu jen proto, aby se zobrazily ve widgetech. Aplikace se připojuje k internetu jen kvůli počasí (Open-Meteo obdrží polohu vybraného města a hledaný název), kvůli čtení odkazů na kalendáře, které přidáte, a kvůli stažení nástroje Google pro vyřezávání fotek. Pokud zapneš počasí tam, kde jsi, tvá přibližná poloha se čte i při zavřené aplikaci, zaokrouhlí se asi na 1 km a posílá se jen službě Open-Meteo a službě Androidu, která najde název obce.",
 "play": "Stáhnout z Google Play",
 "play_soon": "Již brzy na Google Play",
 "module_t": "Modul TimeTree",
@@ -35,5 +35,8 @@
 "only_3_t": "TimeTree ve vašich widgetech",
 "only_3": "Připomenutí z TimeTree se zobrazují vedle ostatních kalendářů, bez rootu. S modulem všechny vaše události.",
 "only_4_t": "Styl podle vaší tapety",
-"only_4": "Barvy, matné sklo a dokonce i tvar widgetů se mohou řídit vaší tapetou."
+"only_4": "Barvy, matné sklo a dokonce i tvar widgetů se mohou řídit vaší tapetou.",
+"demo_without": "Bez hloubky",
+"demo_with": "S hloubkou",
+"demo_widgets": "I tvoje widgety"
 }

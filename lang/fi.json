@@ -18,7 +18,7 @@
 "root": "Ota ”Root-ominaisuudet” käyttöön sovelluksessa: syvyystehoste seuraa widgetejäsi, kun siirrät niitä.",
 "independent": "Strata Widget on itsenäinen sovellus. Se ei ole sidoksissa TimeTree, Inc:iin.",
 "privacy_t": "Tietosuoja",
-"privacy": "Strata Widget ei kerää mitään. Kalenterit, ilmoitukset ja terveystiedot luetaan puhelimessasi vain widgeteissäsi näyttämistä varten. Sovellus yhdistää internetiin vain säätä varten (Open-Meteo saa valitsemasi paikkakunnan sijainnin ja hakemasi nimen), lukeakseen lisäämäsi kalenterilinkit ja ladatakseen Googlen työkalun, joka rajaa kuvien kohteet.",
+"privacy": "Strata Widget ei kerää mitään. Kalenterit, ilmoitukset ja terveystiedot luetaan puhelimessasi vain widgeteissäsi näyttämistä varten. Sovellus yhdistää internetiin vain säätä varten (Open-Meteo saa valitsemasi paikkakunnan sijainnin ja hakemasi nimen), lukeakseen lisäämäsi kalenterilinkit ja ladatakseen Googlen työkalun, joka rajaa kuvien kohteet. Jos otat käyttöön sään sijainnissasi, likimääräinen sijaintisi luetaan myös sovelluksen ollessa suljettuna, pyöristetään noin 1 km:n tarkkuuteen ja lähetetään vain Open-Meteolle ja Androidin palveluun, joka hakee paikkakunnan nimen.",
 "play": "Lataa Google Playsta",
 "play_soon": "Tulossa pian Google Playhin",
 "module_t": "TimeTree-moduuli",
@@ -35,5 +35,8 @@
 "only_3_t": "TimeTree widgeteissäsi",
 "only_3": "TimeTree-muistutuksesi näkyvät muiden kalenteriesi rinnalla ilman rootia. Moduulin kanssa näet kaikki tapahtumasi.",
 "only_4_t": "Tyyli taustakuvastasi",
-"only_4": "Värit, huurrelasi ja jopa widgetien muoto voivat mukautua taustakuvaasi."
+"only_4": "Värit, huurrelasi ja jopa widgetien muoto voivat mukautua taustakuvaasi.",
+"demo_without": "Ilman syvyyttä",
+"demo_with": "Syvyyden kanssa",
+"demo_widgets": "Myös widgetit"
 }

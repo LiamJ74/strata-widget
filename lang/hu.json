@@ -18,7 +18,7 @@
 "root": "Kapcsold be a „Root funkciók” lehetőséget az appban: a mélységeffekt követi az áthelyezett widgeteket.",
 "independent": "A Strata Widget független alkalmazás. Nem áll kapcsolatban a TimeTree, Inc. céggel.",
 "privacy_t": "Adatvédelem",
-"privacy": "A Strata Widget semmit sem gyűjt. A naptárakat, az értesítéseket és az egészségadatokat a telefonodon olvassa, csak azért, hogy megjelenítse őket a widgetekben. Az app csak az időjárás miatt (az Open-Meteo a kiválasztott település helyét és a keresett nevet kapja meg), a hozzáadott naptárlinkek beolvasásához és a Google fotókivágó eszközének letöltéséhez csatlakozik az internethez.",
+"privacy": "A Strata Widget semmit sem gyűjt. A naptárakat, az értesítéseket és az egészségadatokat a telefonodon olvassa, csak azért, hogy megjelenítse őket a widgetekben. Az app csak az időjárás miatt (az Open-Meteo a kiválasztott település helyét és a keresett nevet kapja meg), a hozzáadott naptárlinkek beolvasásához és a Google fotókivágó eszközének letöltéséhez csatlakozik az internethez. Ha bekapcsolod a helyi időjárást, az alkalmazás beolvassa a hozzávetőleges helyedet, zárt állapotban is, kb. 1 km-re kerekíti, és csak az Open-Meteónak, valamint az Android településnevet kereső szolgáltatásának küldi el.",
 "play": "Szerezd meg a Google Playen",
 "play_soon": "Hamarosan a Google Playen",
 "module_t": "TimeTree-modul",
@@ -35,5 +35,8 @@
 "only_3_t": "TimeTree a widgetjeidben",
 "only_3": "A TimeTree-emlékeztetőid a többi naptárad mellett jelennek meg, root nélkül. A modullal az összes eseményed.",
 "only_4_t": "A háttérképedhez igazodó stílus",
-"only_4": "A színek, a homályos üveg, sőt a widgetek formája is követheti a háttérképedet."
+"only_4": "A színek, a homályos üveg, sőt a widgetek formája is követheti a háttérképedet.",
+"demo_without": "Mélység nélkül",
+"demo_with": "Mélységgel",
+"demo_widgets": "A widgetjeid is"
 }

@@ -18,7 +18,7 @@
 "root": "Activează „Funcții root” în aplicație: efectul de profunzime îți urmează widgeturile când le muți.",
 "independent": "Strata Widget este o aplicație independentă. Nu este afiliată cu TimeTree, Inc.",
 "privacy_t": "Confidențialitate",
-"privacy": "Strata Widget nu colectează nimic. Calendarele, notificările și datele de sănătate sunt citite pe telefonul tău, doar pentru a fi afișate în widgeturi. Aplicația se conectează la internet numai pentru vreme (Open-Meteo primește poziția localității alese și numele pe care îl cauți), pentru a citi linkurile de calendar pe care le adaugi și pentru a descărca instrumentul Google care decupează fotografii.",
+"privacy": "Strata Widget nu colectează nimic. Calendarele, notificările și datele de sănătate sunt citite pe telefonul tău, doar pentru a fi afișate în widgeturi. Aplicația se conectează la internet numai pentru vreme (Open-Meteo primește poziția localității alese și numele pe care îl cauți), pentru a citi linkurile de calendar pe care le adaugi și pentru a descărca instrumentul Google care decupează fotografii. Dacă activezi vremea de unde te afli, locația ta aproximativă este citită, chiar și când aplicația este închisă, rotunjită la aproximativ 1 km și trimisă doar către Open-Meteo și serviciul Android care găsește numele localității.",
 "play": "Disponibil pe Google Play",
 "play_soon": "În curând pe Google Play",
 "module_t": "Modulul TimeTree",
@@ -35,5 +35,8 @@
 "only_3_t": "TimeTree în widgeturile tale",
 "only_3": "Mementourile TimeTree apar lângă celelalte calendare, fără root. Cu modulul, toate evenimentele tale.",
 "only_4_t": "Un stil inspirat de fundalul tău",
-"only_4": "Culorile, efectul mat și chiar forma widgeturilor pot urma imaginea ta de fundal."
+"only_4": "Culorile, efectul mat și chiar forma widgeturilor pot urma imaginea ta de fundal.",
+"demo_without": "Fără profunzime",
+"demo_with": "Cu profunzime",
+"demo_widgets": "Și widgeturile tale"
 }

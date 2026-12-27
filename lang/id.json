@@ -18,7 +18,7 @@
 "root": "Aktifkan “Fitur root” di aplikasi: efek kedalaman mengikuti widget saat Anda memindahkannya.",
 "independent": "Strata Widget adalah aplikasi independen dan tidak berafiliasi dengan TimeTree, Inc.",
 "privacy_t": "Privasi",
-"privacy": "Strata Widget tidak mengumpulkan apa pun. Kalender, notifikasi, dan data kesehatan dibaca di ponsel Anda, hanya untuk ditampilkan di widget. Aplikasi terhubung ke internet hanya untuk cuaca (Open-Meteo menerima posisi kota yang Anda pilih dan nama yang Anda telusuri), untuk membaca link kalender yang Anda tambahkan, dan untuk mendownload alat dari Google yang memisahkan subjek foto.",
+"privacy": "Strata Widget tidak mengumpulkan apa pun. Kalender, notifikasi, dan data kesehatan dibaca di ponsel Anda, hanya untuk ditampilkan di widget. Aplikasi terhubung ke internet hanya untuk cuaca (Open-Meteo menerima posisi kota yang Anda pilih dan nama yang Anda telusuri), untuk membaca link kalender yang Anda tambahkan, dan untuk mendownload alat dari Google yang memisahkan subjek foto. Jika Anda mengaktifkan cuaca di tempat Anda berada, perkiraan lokasi Anda dibaca, bahkan saat aplikasi ditutup, dibulatkan sekitar 1 km, dan hanya dikirim ke Open-Meteo dan layanan Android yang mencari nama kota.",
 "play": "Dapatkan di Google Play",
 "play_soon": "Segera hadir di Google Play",
 "module_t": "Modul TimeTree",
@@ -35,5 +35,8 @@
 "only_3_t": "TimeTree di widget Anda",
 "only_3": "Pengingat TimeTree Anda muncul di samping kalender lainnya, tanpa root. Dengan modul, semua acara Anda.",
 "only_4_t": "Gaya yang diambil dari wallpaper Anda",
-"only_4": "Warna, kaca buram, bahkan bentuk widget dapat mengikuti wallpaper Anda."
+"only_4": "Warna, kaca buram, bahkan bentuk widget dapat mengikuti wallpaper Anda.",
+"demo_without": "Tanpa kedalaman",
+"demo_with": "Dengan kedalaman",
+"demo_widgets": "Widget Anda juga"
 }

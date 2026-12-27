@@ -18,7 +18,7 @@
 "root": "Zet ‘Rootfuncties’ aan in de app: het diepte-effect volgt je widgets als je ze verplaatst.",
 "independent": "Strata Widget is een onafhankelijke app en is niet verbonden aan TimeTree, Inc.",
 "privacy_t": "Privacy",
-"privacy": "Strata Widget verzamelt niets. Agenda's, meldingen en gezondheidsgegevens worden op je telefoon gelezen, alleen om ze in je widgets te tonen. De app maakt alleen verbinding met internet voor het weer (Open-Meteo ontvangt de locatie van de plaats die je kiest en de naam waarop je zoekt), om de agendalinks te lezen die je toevoegt en om de tool van Google te downloaden die foto's uitknipt.",
+"privacy": "Strata Widget verzamelt niets. Agenda's, meldingen en gezondheidsgegevens worden op je telefoon gelezen, alleen om ze in je widgets te tonen. De app maakt alleen verbinding met internet voor het weer (Open-Meteo ontvangt de locatie van de plaats die je kiest en de naam waarop je zoekt), om de agendalinks te lezen die je toevoegt en om de tool van Google te downloaden die foto's uitknipt. Als je het weer op jouw plek inschakelt, wordt je geschatte locatie gelezen, ook als de app gesloten is, afgerond op ongeveer 1 km en alleen verstuurd naar Open-Meteo en naar de dienst van Android die de plaatsnaam vindt.",
 "play": "Ontdek het op Google Play",
 "play_soon": "Binnenkort op Google Play",
 "module_t": "TimeTree-module",
@@ -35,5 +35,8 @@
 "only_3_t": "TimeTree in je widgets",
 "only_3": "Je TimeTree-herinneringen verschijnen naast je andere agenda's, zonder root. Met de module zie je al je afspraken.",
 "only_4_t": "Een stijl uit je achtergrond",
-"only_4": "Kleuren, matglas en zelfs de vorm van de widgets kunnen je achtergrond volgen."
+"only_4": "Kleuren, matglas en zelfs de vorm van de widgets kunnen je achtergrond volgen.",
+"demo_without": "Zonder diepte",
+"demo_with": "Met diepte",
+"demo_widgets": "Je widgets ook"
 }

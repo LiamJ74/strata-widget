@@ -18,7 +18,7 @@
 "root": "Aktiviere „Root-Funktionen“ in der App: Der Tiefeneffekt folgt deinen Widgets, wenn du sie verschiebst.",
 "independent": "Strata Widget ist eine unabhängige App. Sie steht in keiner Verbindung zu TimeTree, Inc.",
 "privacy_t": "Datenschutz",
-"privacy": "Strata Widget sammelt nichts. Kalender, Benachrichtigungen und Gesundheitsdaten werden auf deinem Handy gelesen, nur um sie in deinen Widgets anzuzeigen. Die App verbindet sich nur mit dem Internet, um das Wetter abzurufen (Open-Meteo erhält die Position des gewählten Ortes und den Namen, nach dem du suchst), um die von dir hinzugefügten Kalenderlinks zu lesen und um das Google-Tool herunterzuladen, das Fotos freistellt.",
+"privacy": "Strata Widget sammelt nichts. Kalender, Benachrichtigungen und Gesundheitsdaten werden auf deinem Handy gelesen, nur um sie in deinen Widgets anzuzeigen. Die App verbindet sich nur mit dem Internet, um das Wetter abzurufen (Open-Meteo erhält die Position des gewählten Ortes und den Namen, nach dem du suchst), um die von dir hinzugefügten Kalenderlinks zu lesen und um das Google-Tool herunterzuladen, das Fotos freistellt. Wenn du das Wetter an deinem Standort aktivierst, wird dein ungefährer Standort gelesen, auch bei geschlossener App, auf etwa 1 km gerundet und nur an Open-Meteo und an den Android-Dienst gesendet, der den Ortsnamen findet.",
 "play": "Jetzt bei Google Play",
 "play_soon": "Demnächst bei Google Play",
 "module_t": "TimeTree-Modul",
@@ -35,5 +35,8 @@
 "only_3_t": "TimeTree in deinen Widgets",
 "only_3": "Deine TimeTree-Erinnerungen erscheinen neben deinen anderen Kalendern, ganz ohne Root. Mit dem Modul siehst du alle deine Termine.",
 "only_4_t": "Ein Stil aus deinem Hintergrundbild",
-"only_4": "Farben, Milchglas und sogar die Form der Widgets können sich nach deinem Hintergrundbild richten."
+"only_4": "Farben, Milchglas und sogar die Form der Widgets können sich nach deinem Hintergrundbild richten.",
+"demo_without": "Ohne Tiefe",
+"demo_with": "Mit Tiefe",
+"demo_widgets": "Auch deine Widgets"
 }

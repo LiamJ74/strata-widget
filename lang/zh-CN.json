@@ -18,7 +18,7 @@
 "root": "在应用中开启“Root 功能”：移动小组件时，景深效果会自动跟随。",
 "independent": "Strata Widget 是一款独立应用，与 TimeTree, Inc. 没有关联。",
 "privacy_t": "隐私",
-"privacy": "Strata Widget 不收集任何数据。日历、通知和健康数据都在你的手机上读取，仅用于在小组件中显示。应用只在以下情况联网：获取天气（Open-Meteo 会收到你所选城市的位置和你搜索的城市名称）、读取你添加的日历链接，以及下载 Google 的照片抠图工具。",
+"privacy": "Strata Widget 不收集任何数据。日历、通知和健康数据都在你的手机上读取，仅用于在小组件中显示。应用只在以下情况联网：获取天气（Open-Meteo 会收到你所选城市的位置和你搜索的城市名称）、读取你添加的日历链接，以及下载 Google 的照片抠图工具。如果您开启所在位置的天气，应用会读取您的大致位置（即使应用已关闭），四舍五入到约 1 公里，仅发送给 Open-Meteo 和用于查找城市名称的 Android 服务。",
 "play": "在 Google Play 下载",
 "play_soon": "即将登陆 Google Play",
 "module_t": "TimeTree 模块",
@@ -35,5 +35,8 @@
 "only_3_t": "小组件里的 TimeTree",
 "only_3": "TimeTree 提醒会与你的其他日历一起显示，无需 root。使用模块，还能显示所有日程。",
 "only_4_t": "取自壁纸的风格",
-"only_4": "颜色、磨砂玻璃，甚至小组件的形状，都可以跟随你的壁纸。"
+"only_4": "颜色、磨砂玻璃，甚至小组件的形状，都可以跟随你的壁纸。",
+"demo_without": "无景深",
+"demo_with": "有景深",
+"demo_widgets": "小部件也可以"
 }

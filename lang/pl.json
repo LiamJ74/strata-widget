@@ -18,7 +18,7 @@
 "root": "Włącz „Funkcje root” w aplikacji: efekt głębi podąży za przenoszonymi widżetami.",
 "independent": "Strata Widget to niezależna aplikacja. Nie jest powiązana z TimeTree, Inc.",
 "privacy_t": "Prywatność",
-"privacy": "Strata Widget niczego nie zbiera. Kalendarze, powiadomienia i dane o zdrowiu są odczytywane na Twoim telefonie wyłącznie po to, by pokazać je w widżetach. Aplikacja łączy się z internetem tylko po to, by sprawdzić pogodę (Open-Meteo otrzymuje położenie wybranej miejscowości i wyszukiwaną nazwę), odczytać dodane przez Ciebie linki do kalendarzy i pobrać narzędzie Google do wycinania zdjęć.",
+"privacy": "Strata Widget niczego nie zbiera. Kalendarze, powiadomienia i dane o zdrowiu są odczytywane na Twoim telefonie wyłącznie po to, by pokazać je w widżetach. Aplikacja łączy się z internetem tylko po to, by sprawdzić pogodę (Open-Meteo otrzymuje położenie wybranej miejscowości i wyszukiwaną nazwę), odczytać dodane przez Ciebie linki do kalendarzy i pobrać narzędzie Google do wycinania zdjęć. Jeśli włączysz pogodę w miejscu, w którym jesteś, Twoja przybliżona lokalizacja jest odczytywana, także przy zamkniętej aplikacji, zaokrąglana do około 1 km i wysyłana tylko do Open-Meteo i do usługi Androida, która znajduje nazwę miejscowości.",
 "play": "Pobierz z Google Play",
 "play_soon": "Wkrótce w Google Play",
 "module_t": "Moduł TimeTree",
@@ -35,5 +35,8 @@
 "only_3_t": "TimeTree w Twoich widżetach",
 "only_3": "Przypomnienia TimeTree pojawiają się obok innych kalendarzy, bez roota. Z modułem: wszystkie wydarzenia.",
 "only_4_t": "Styl prosto z tapety",
-"only_4": "Kolory, matowe szkło, a nawet kształt widżetów mogą dopasować się do Twojej tapety."
+"only_4": "Kolory, matowe szkło, a nawet kształt widżetów mogą dopasować się do Twojej tapety.",
+"demo_without": "Bez głębi",
+"demo_with": "Z głębią",
+"demo_widgets": "Twoje widżety też"
 }
